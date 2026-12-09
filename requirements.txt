@@ -1,0 +1,11 @@
+numpy
+torch>=2.2
+sentence-transformers      # BGE-M3 embedder and cross-encoder re-ranker
+faiss-cpu                  # optional; numpy fallback is used if missing
+spacy                      # optional NER (python -m spacy download en_core_web_sm)
+tiktoken                   # optional exact token counts
+datasets                   # dataset loaders
+openai                     # GPT-4o-mini
+transformers               # Llama-3.1-8B-Instruct
+ragas                      # faithfulness / answer relevancy as in the paper
+pytest
